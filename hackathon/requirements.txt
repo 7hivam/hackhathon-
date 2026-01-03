@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+PyPDF2
+python-docx
+plotly
+pandas
+streamlit-option-menu
+fpdf
+python-dotenv
